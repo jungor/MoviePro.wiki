@@ -24,6 +24,7 @@
 |...|post|...|用户登录，提交`username`和`password`两个参数登录，登陆成功跳转到首页|
 |...|post|...|用户注册，提交`username`和`password`两个参数进行注册，注册成功自动登录并跳转到首页|
 |...|post|...|电影查询，提交`search_str`参数，返回包含该字符串的电影名数组（json）|
-|...|post|...|座位表查询，提交`movie_name`和`serial_number`两个参数，返回该电影该场次的座位信息数组（json）|
-|...|post|...|订单提交，提交"username","movie_name","serial_number","seats"参数，保存订单并更新电影场次信息|
+|...|post|...|场次查询，提交`movie_name`和`cinema_name`参数，返回该影院该电影的场次信息数组(json)|
+|...|post|...|座位表查询，提交`movie_name`，`cinema_name`和`serial_number`参数，返回该电影该场次的座位信息数组（json）|
+|...|post|...|订单提交，提交`username`,`movie_name`,`cinama_name`，`serial_number`和`seats`参数，保存订单并更新电影场次信息|
 |...|post|...|订单查询，提交`username`参数，返回该用户的所有订单信息（json）|
